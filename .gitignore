@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Go build artifacts
+bin/
+build/
+dist/
+out/
+*.test
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+coverage/
+coverage.*.out
+
+# Environment files (keep example templates committed)
+.env
+.env.*
+!.env.example
+
+# Temporary/cache
+.cache/
+
+# Docker (project-specific overrides)
+docker-compose.override.yml
